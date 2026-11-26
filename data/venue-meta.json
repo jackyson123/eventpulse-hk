@@ -1,0 +1,1552 @@
+{
+ "53": {
+  "nameC": "香港仔公共圖書館",
+  "nameE": "Aberdeen Public Library",
+  "lat": 22.2491681,
+  "lng": 114.1544417,
+  "district": "南區",
+  "districtEn": "Southern",
+  "address": "南寧街, 南區",
+  "source": "osm"
+ },
+ "54": {
+  "nameC": "鴨脷洲公共圖書館",
+  "nameE": "Ap Lei Chau Public Library",
+  "lat": 22.2443768,
+  "lng": 114.1556014,
+  "district": "南區",
+  "districtEn": "Southern",
+  "address": "洪聖街8號, 南區",
+  "source": "osm"
+ },
+ "55": {
+  "nameC": "蝴蝶邨公共圖書館",
+  "nameE": "Butterfly Estate Public Library",
+  "lat": 22.3762351,
+  "lng": 113.9630467,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "蝶景路, 屯門區",
+  "source": "osm"
+ },
+ "56": {
+  "nameC": "柴灣公共圖書館",
+  "nameE": "Chai Wan Public Library",
+  "lat": 22.2631748,
+  "lng": 114.2400151,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "新廈街338號, 東區",
+  "source": "osm"
+ },
+ "57": {
+  "nameC": "長洲公共圖書館",
+  "nameE": "Cheung Chau Public Library",
+  "lat": 22.2069408,
+  "lng": 114.0284605,
+  "district": "離島區",
+  "districtEn": "Islands",
+  "address": "小食里2號, 長洲",
+  "source": "osm"
+ },
+ "58": {
+  "nameC": "大會堂公共圖書館",
+  "nameE": "City Hall Public Library",
+  "lat": 22.2821393,
+  "lng": 114.1609265,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "干諾道中5號, 中環",
+  "source": "osm"
+ },
+ "59": {
+  "nameC": "電氣道公共圖書館",
+  "nameE": "Electric Road Public Library",
+  "lat": 22.2895915,
+  "lng": 114.1936245,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "電氣道, 東區",
+  "source": "osm"
+ },
+ "60": {
+  "nameC": "花園街公共圖書館",
+  "nameE": "Fa Yuen Street Public Library",
+  "lat": 22.3206788,
+  "lng": 114.1705695,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "快富街123A號, 旺角",
+  "source": "osm"
+ },
+ "61": {
+  "nameC": "粉嶺公共圖書館",
+  "nameE": "Fanling Public Library",
+  "lat": 22.5001175,
+  "lng": 114.1445884,
+  "district": "北區",
+  "districtEn": "North",
+  "address": "和滿街, 北區",
+  "source": "osm"
+ },
+ "62": {
+  "nameC": "香港中央圖書館",
+  "nameE": "Hong Kong Central Library",
+  "lat": 22.2799275,
+  "lng": 114.189617,
+  "district": "灣仔區",
+  "districtEn": "Wan Chai",
+  "address": "高士威道66號, 灣仔區",
+  "source": "osm"
+ },
+ "63": {
+  "nameC": "紅磡公共圖書館",
+  "nameE": "Hung Hom Public Library",
+  "lat": 22.3075148,
+  "lng": 114.1875125,
+  "district": "九龍城區",
+  "districtEn": "Kowloon City",
+  "address": "馬頭圍道11號, 紅磡",
+  "source": "osm"
+ },
+ "64": {
+  "nameC": "九龍城公共圖書館",
+  "nameE": "Kowloon City Public Library",
+  "lat": 22.3298166,
+  "lng": 114.1890311,
+  "district": "九龍城區",
+  "districtEn": "Kowloon City",
+  "address": "侯王道100號, 九龍城",
+  "source": "osm"
+ },
+ "65": {
+  "nameC": "九龍公共圖書館",
+  "nameE": "Kowloon Public Library",
+  "lat": 22.3185398,
+  "lng": 114.1760652,
+  "district": "九龍城區",
+  "districtEn": "Kowloon City",
+  "address": "培正道5號, 何文田",
+  "source": "osm"
+ },
+ "66": {
+  "nameC": "荔枝角公共圖書館",
+  "nameE": "Lai Chi Kok Public Library",
+  "lat": 22.3401785,
+  "lng": 114.1383792,
+  "district": "深水埗區",
+  "districtEn": "Sham Shui Po",
+  "address": "荔灣道19號, 深水埗區",
+  "source": "osm"
+ },
+ "67": {
+  "nameC": "藍田公共圖書館",
+  "nameE": "Lam Tin Public Library",
+  "lat": 22.3099886,
+  "lng": 114.2373769,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "德田街1號, 藍田",
+  "source": "osm"
+ },
+ "68": {
+  "nameC": "瀝源公共圖書館",
+  "nameE": "Lek Yuen Public Library",
+  "lat": 22.3845661,
+  "lng": 114.1903574,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "沙田鄉事會路, 沙田中",
+  "source": "osm"
+ },
+ "69": {
+  "nameC": "駱克道公共圖書館",
+  "nameE": "Lockhart Road Public Library",
+  "lat": 22.2781548,
+  "lng": 114.1753132,
+  "district": "灣仔區",
+  "districtEn": "Wan Chai",
+  "address": "駱克道225號, 灣仔",
+  "source": "osm"
+ },
+ "70": {
+  "nameC": "樂富公共圖書館",
+  "nameE": "Lok Fu Public Library",
+  "lat": 22.338061,
+  "lng": 114.1861254,
+  "district": "黃大仙區",
+  "districtEn": "Wong Tai Sin",
+  "address": "聯合道, 九龍仔",
+  "source": "osm"
+ },
+ "71": {
+  "nameC": "龍興公共圖書館",
+  "nameE": "Lung Hing Public Library",
+  "lat": 22.3406265,
+  "lng": 114.1928439,
+  "district": "黃大仙區",
+  "districtEn": "Wong Tai Sin",
+  "address": "正德街, 黃大仙",
+  "source": "osm"
+ },
+ "72": {
+  "nameC": "梅窩公共圖書館",
+  "nameE": "Mui Wo Public Library",
+  "lat": 22.2671357,
+  "lng": 113.9964245,
+  "district": "離島區",
+  "districtEn": "Islands",
+  "address": "梅窩涌口街, 離島區",
+  "source": "osm"
+ },
+ "73": {
+  "nameC": "牛池灣公共圖書館",
+  "nameE": "Ngau Chi Wan Public Library",
+  "lat": 22.3345573,
+  "lng": 114.2088885,
+  "district": "黃大仙區",
+  "districtEn": "Wong Tai Sin",
+  "address": "金池徑11號, 牛池灣",
+  "source": "osm"
+ },
+ "74": {
+  "nameC": "牛頭角公共圖書館",
+  "nameE": "Ngau Tau Kok Public Library",
+  "lat": 22.3210566,
+  "lng": 114.2161632,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "安德道, 觀塘區",
+  "source": "osm"
+ },
+ "75": {
+  "nameC": "北葵涌公共圖書館",
+  "nameE": "North Kwai Chung Public Library",
+  "lat": 22.3704736,
+  "lng": 114.1388038,
+  "district": "葵青區",
+  "districtEn": "Kwai Tsing",
+  "address": "石蔭路, 葵青區",
+  "source": "osm"
+ },
+ "76": {
+  "nameC": "南丫島北段公共圖書館",
+  "nameE": "North Lamma Public Library",
+  "lat": 22.2271548,
+  "lng": 114.1095682,
+  "district": "離島區",
+  "districtEn": "Islands",
+  "address": "榕樹灣大街1號, 離島區",
+  "source": "osm"
+ },
+ "77": {
+  "nameC": "北角公共圖書館",
+  "nameE": "North Point Public Library",
+  "lat": 22.2911036,
+  "lng": 114.2054782,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "百福道, 東區",
+  "source": "osm"
+ },
+ "78": {
+  "nameC": "石硤尾公共圖書館",
+  "nameE": "Shek Kip Mei Public Library",
+  "lat": 22.333202,
+  "lng": 114.1672176,
+  "district": "深水埗區",
+  "districtEn": "Sham Shui Po",
+  "address": "南昌街, 石硤尾",
+  "source": "osm"
+ },
+ "79": {
+  "nameC": "坪洲公共圖書館",
+  "nameE": "Peng Chau Public Library",
+  "lat": 22.2849512,
+  "lng": 114.0379819,
+  "district": "離島區",
+  "districtEn": "Islands",
+  "address": "露坪街6號, 坪洲",
+  "source": "osm"
+ },
+ "80": {
+  "nameC": "保安道公共圖書館",
+  "nameE": "Po On Road Public Library",
+  "lat": 22.3385511,
+  "lng": 114.1575205,
+  "district": "深水埗區",
+  "districtEn": "Sham Shui Po",
+  "address": "順寧道325-329號, 深水埗區",
+  "source": "osm"
+ },
+ "81": {
+  "nameC": "薄扶林公共圖書館",
+  "nameE": "Pok Fu Lam Public Library",
+  "lat": 22.2505956,
+  "lng": 114.1365583,
+  "district": "南區",
+  "districtEn": "Southern",
+  "address": "瀑布灣道, 南區",
+  "source": "osm"
+ },
+ "82": {
+  "nameC": "鰂魚涌公共圖書館",
+  "nameE": "Quarry Bay Public Library",
+  "lat": 22.283575,
+  "lng": 114.2119514,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "鰂魚涌街, 鰂魚涌",
+  "source": "osm"
+ },
+ "83": {
+  "nameC": "西貢公共圖書館",
+  "nameE": "Sai Kung Public Library",
+  "lat": 22.3817876,
+  "lng": 114.2724962,
+  "district": "西貢區",
+  "districtEn": "Sai Kung",
+  "address": "敬民街34號, 西貢市中心",
+  "source": "osm"
+ },
+ "84": {
+  "nameC": "鯉魚門公共圖書館",
+  "nameE": "Lei Yue Mun Public Library",
+  "lat": 22.2921822,
+  "lng": 114.2386253,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "鯉魚門徑6號, 觀塘區",
+  "source": "osm"
+ },
+ "85": {
+  "nameC": "新蒲崗公共圖書館",
+  "nameE": "San Po Kong Public Library",
+  "lat": 22.3347515,
+  "lng": 114.1959934,
+  "district": "黃大仙區",
+  "districtEn": "Wong Tai Sin",
+  "address": "崇齡街33號, 新蒲崗",
+  "source": "osm"
+ },
+ "86": {
+  "nameC": "秀茂坪公共圖書館",
+  "nameE": "Sau Mau Ping Public Library",
+  "lat": 22.3179488,
+  "lng": 114.2317219,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "秀明道, 秀茂坪",
+  "source": "osm"
+ },
+ "87": {
+  "nameC": "沙頭角公共圖書館",
+  "nameE": "Sha Tau Kok Public Library",
+  "lat": 22.5446946,
+  "lng": 114.2233731,
+  "district": "北區",
+  "districtEn": "North",
+  "address": "順興街, 沙頭角市中心",
+  "source": "osm"
+ },
+ "88": {
+  "nameC": "沙田公共圖書館",
+  "nameE": "Sha Tin Public Library",
+  "lat": 22.3805997,
+  "lng": 114.1892631,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "宜正里, 沙田區",
+  "source": "osm"
+ },
+ "89": {
+  "nameC": "石塘咀公共圖書館",
+  "nameE": "Shek Tong Tsui Public Library",
+  "lat": 22.2857396,
+  "lng": 114.1359786,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "皇后大道西, 石塘咀",
+  "source": "osm"
+ },
+ "90": {
+  "nameC": "石圍角公共圖書館",
+  "nameE": "Shek Wai Kok Public Library",
+  "lat": 22.3747556,
+  "lng": 114.1240934,
+  "district": "荃灣區",
+  "districtEn": "Tsuen Wan",
+  "address": "石圍角路, 荃灣區",
+  "source": "osm"
+ },
+ "91": {
+  "nameC": "上水公共圖書館",
+  "nameE": "Sheung Shui Public Library",
+  "lat": 22.5018392,
+  "lng": 114.130704,
+  "district": "北區",
+  "districtEn": "North",
+  "address": "智昌路, 北區",
+  "source": "osm"
+ },
+ "92": {
+  "nameC": "瑞和街公共圖書館",
+  "nameE": "Shui Wo Street Public Library",
+  "lat": 22.3155796,
+  "lng": 114.2244398,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "崇仁街, 觀塘區",
+  "source": "osm"
+ },
+ "93": {
+  "nameC": "順利邨公共圖書館",
+  "nameE": "Shun Lee Estate Public Library",
+  "lat": 22.3294866,
+  "lng": 114.2254212,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "順利邨道, 佐敦谷",
+  "source": "osm"
+ },
+ "94": {
+  "nameC": "士美非路公共圖書館",
+  "nameE": "Smithfield Public Library",
+  "lat": 22.2817207,
+  "lng": 114.1284836,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "士美菲路12K號, 堅尼地城",
+  "source": "osm"
+ },
+ "95": {
+  "nameC": "南葵涌公共圖書館",
+  "nameE": "South Kwai Chung Public Library",
+  "lat": 22.3631045,
+  "lng": 114.1318159,
+  "district": "葵青區",
+  "districtEn": "Kwai Tsing",
+  "address": "興芳路, 葵青區",
+  "source": "osm"
+ },
+ "96": {
+  "nameC": "南丫島南段公共圖書館",
+  "nameE": "South Lamma Public Library",
+  "lat": 22.2059301,
+  "lng": 114.1317206,
+  "district": "離島區",
+  "districtEn": "Islands",
+  "address": "索罟灣第二街, 離島區",
+  "source": "osm"
+ },
+ "97": {
+  "nameC": "大興公共圖書館",
+  "nameE": "Tai Hing Public Library",
+  "lat": 22.4021625,
+  "lng": 113.9702525,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "大興街80號, 屯門區",
+  "source": "osm"
+ },
+ "98": {
+  "nameC": "大角咀公共圖書館",
+  "nameE": "Tai Kok Tsui Public Library",
+  "lat": 22.3220105,
+  "lng": 114.1627344,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "福全街 Fuk Tsun Street63號, 大角咀",
+  "source": "osm"
+ },
+ "99": {
+  "nameC": "大澳公共圖書館",
+  "nameE": "Tai O Public Library",
+  "lat": 22.2534336,
+  "lng": 113.8656506,
+  "district": "離島區",
+  "districtEn": "Islands",
+  "address": "龍盛街, 離島區",
+  "source": "osm"
+ },
+ "100": {
+  "nameC": "大埔公共圖書館",
+  "nameE": "Tai Po Public Library",
+  "lat": 22.4461914,
+  "lng": 114.1662302,
+  "district": "大埔區",
+  "districtEn": "Tai Po",
+  "address": "寶鄉里8號, 大埔區",
+  "source": "osm"
+ },
+ "101": {
+  "nameC": "屏山天水圍公共圖書館",
+  "nameE": "Ping Shan Tin Shui Wai Public Library",
+  "lat": 22.4470105,
+  "lng": 114.0048692,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "聚星路, 元朗區",
+  "source": "osm"
+ },
+ "102": {
+  "nameC": "土瓜灣公共圖書館",
+  "nameE": "To Kwa Wan Public Library",
+  "lat": 22.3171598,
+  "lng": 114.1880318,
+  "district": "九龍城區",
+  "districtEn": "Kowloon City",
+  "address": "九龍城道, 土瓜灣",
+  "source": "osm"
+ },
+ "103": {
+  "nameC": "將軍澳公共圖書館",
+  "nameE": "Tseung Kwan O Public Library",
+  "lat": 22.3182092,
+  "lng": 114.2594433,
+  "district": "西貢區",
+  "districtEn": "Sai Kung",
+  "address": "運隆路9號, 寶林",
+  "source": "osm"
+ },
+ "104": {
+  "nameC": "尖沙咀公共圖書館",
+  "nameE": "Tsim Sha Tsui Public Library",
+  "lat": 22.301597,
+  "lng": 114.1785303,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "科學館道, 油尖旺區",
+  "source": "osm"
+ },
+ "105": {
+  "nameC": "青衣公共圖書館",
+  "nameE": "Tsing Yi Public Library",
+  "lat": 22.3542168,
+  "lng": 114.1065651,
+  "district": "葵青區",
+  "districtEn": "Kwai Tsing",
+  "address": "青敬路, 葵青區",
+  "source": "osm"
+ },
+ "106": {
+  "nameC": "荃灣公共圖書館",
+  "nameE": "Tsuen Wan Public Library",
+  "lat": 22.3742767,
+  "lng": 114.1156032,
+  "district": "荃灣區",
+  "districtEn": "Tsuen Wan",
+  "address": "西樓角路, 荃灣區",
+  "source": "osm"
+ },
+ "107": {
+  "nameC": "慈雲山公共圖書館",
+  "nameE": "Tsz Wan Shan Public Library",
+  "lat": 22.3484359,
+  "lng": 114.200501,
+  "district": "黃大仙區",
+  "districtEn": "Wong Tai Sin",
+  "address": "惠華街23號, 慈雲山",
+  "source": "osm"
+ },
+ "108": {
+  "nameC": "屯門公共圖書館",
+  "nameE": "Tuen Mun Public Library",
+  "lat": 22.391122,
+  "lng": 113.9768019,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯喜路1號, 屯門區",
+  "source": "osm"
+ },
+ "109": {
+  "nameC": "元州街公共圖書館",
+  "nameE": "Un Chau Street Public Library",
+  "lat": 22.3320833,
+  "lng": 114.1633934,
+  "district": "深水埗區",
+  "districtEn": "Sham Shui Po",
+  "address": "元州街59-63號, 深水埗",
+  "source": "osm"
+ },
+ "110": {
+  "nameC": "黃泥涌公共圖書館",
+  "nameE": "Wong Nai Chung Public Library",
+  "lat": 22.2688224,
+  "lng": 114.1857556,
+  "district": "灣仔區",
+  "districtEn": "Wan Chai",
+  "address": "毓秀街, 灣仔區",
+  "source": "osm"
+ },
+ "111": {
+  "nameC": "油蔴地公共圖書館",
+  "nameE": "Yau Ma Tei Public Library",
+  "lat": 22.3093548,
+  "lng": 114.1698278,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "上海街251號, 油麻地",
+  "source": "osm"
+ },
+ "112": {
+  "nameC": "耀東公共圖書館",
+  "nameE": "Yiu Tung Public Library",
+  "lat": 22.2767528,
+  "lng": 114.2257774,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "耀興道, 筲箕灣",
+  "source": "osm"
+ },
+ "113": {
+  "nameC": "元朗公共圖書館",
+  "nameE": "Yuen Long Public Library",
+  "lat": 22.4410637,
+  "lng": 114.0238942,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "馬田路52號, 元朗區",
+  "source": "osm"
+ },
+ "357": {
+  "nameC": "富山公共圖書館",
+  "nameE": "Fu Shan Public Library",
+  "lat": 22.3428127,
+  "lng": 114.2082581,
+  "district": "黃大仙區",
+  "districtEn": "Wong Tai Sin",
+  "address": "蒲崗村道, 斧山",
+  "source": "osm"
+ },
+ "501": {
+  "nameC": "香港文化中心",
+  "nameE": "Hong Kong Cultural Centre",
+  "lat": 22.29386,
+  "lng": 114.17053,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "梳士巴利道, 油尖旺區",
+  "source": "lcsd"
+ },
+ "599": {
+  "nameC": "東涌公共圖書館",
+  "nameE": "Tung Chung Public Library",
+  "lat": 22.2904304,
+  "lng": 113.9440048,
+  "district": "離島區",
+  "districtEn": "Islands",
+  "address": "北大嶼山公路, 離島區",
+  "source": "osm"
+ },
+ "811": {
+  "nameC": "馬鞍山公共圖書館",
+  "nameE": "Ma On Shan Public Library",
+  "lat": 22.4260721,
+  "lng": 114.2303191,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "鞍駿街14號, 馬鞍山市中心",
+  "source": "osm"
+ },
+ "969": {
+  "nameC": "赤柱公共圖書館",
+  "nameE": "Stanley Public Library",
+  "lat": 22.2191879,
+  "lng": 114.2125503,
+  "district": "南區",
+  "districtEn": "Southern",
+  "address": "赤柱新街6號, 南區",
+  "source": "osm"
+ },
+ "1720": {
+  "nameC": "天水圍北公共圖書館",
+  "nameE": "Tin Shui Wai North Public Library",
+  "lat": 22.4683358,
+  "lng": 113.9987684,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "天瑞路, 元朗區",
+  "source": "osm"
+ },
+ "4662": {
+  "nameC": "小西灣公共圖書館",
+  "nameE": "Siu Sai Wan Public Library",
+  "lat": 22.2631887,
+  "lng": 114.2495454,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "富怡道, 小西灣",
+  "source": "osm"
+ },
+ "6858": {
+  "nameC": "調景嶺公共圖書館",
+  "nameE": "Tiu Keng Leng Public Library",
+  "lat": 22.3063902,
+  "lng": 114.2544642,
+  "district": "西貢區",
+  "districtEn": "Sai Kung",
+  "address": "翠嶺路4號, 調景嶺",
+  "source": "osm"
+ },
+ "7434": {
+  "nameC": "粉嶺南公共圖書館",
+  "nameE": "Fanling South Public Library",
+  "lat": 22.4866343,
+  "lng": 114.1438851,
+  "district": "北區",
+  "districtEn": "North",
+  "address": "一鳴路, 北區",
+  "source": "osm"
+ },
+ "7744": {
+  "nameC": "圓洲角公共圖書館",
+  "nameE": "Yuen Chau Kok Public Library",
+  "lat": 22.379356,
+  "lng": 114.2048188,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "銀城街35號, 沙田區",
+  "source": "osm"
+ },
+ "7870": {
+  "nameC": "調景嶺體育館",
+  "nameE": "Tiu Keng Leng Sports Centre",
+  "lat": 22.3063369,
+  "lng": 114.2551022,
+  "district": "西貢區",
+  "districtEn": "Sai Kung",
+  "address": "翠嶺路2號, 調景嶺",
+  "source": "osm"
+ },
+ "8262": {
+  "nameC": "K11 Art House",
+  "nameE": "K11 Art House",
+  "lat": 22.2942249,
+  "lng": 114.174753,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "梳士巴利道18號, 油尖旺區",
+  "source": "osm"
+ },
+ "8265": {
+  "nameC": "深水埗公共圖書館",
+  "nameE": "Sham Shui Po Public Library",
+  "lat": 22.3305389,
+  "lng": 114.1490257,
+  "district": "深水埗區",
+  "districtEn": "Sham Shui Po",
+  "address": "連翔道38號, 深水埗區",
+  "source": "osm"
+ },
+ "8325": {
+  "nameC": "元朗市東社區會堂",
+  "nameE": "Yuen Long Town East Community Hall",
+  "lat": 22.4456968,
+  "lng": 114.0386342,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "朗和路9號, 元朗區",
+  "source": "osm"
+ },
+ "8331": {
+  "nameC": "中西區區內場地",
+  "nameE": "Venues in Central & Western district",
+  "lat": null,
+  "lng": null,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "中西區內多個場地",
+  "source": "manual"
+ },
+ "8332": {
+  "nameC": "東區區內場地",
+  "nameE": "Venues in Eastern district",
+  "lat": null,
+  "lng": null,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "東區內多個場地",
+  "source": "manual"
+ },
+ "8333": {
+  "nameC": "南區區內場地",
+  "nameE": "Venues in Southern district",
+  "lat": null,
+  "lng": null,
+  "district": "南區",
+  "districtEn": "Southern",
+  "address": "南區內多個場地",
+  "source": "manual"
+ },
+ "8334": {
+  "nameC": "灣仔區內場地",
+  "nameE": "Venues in Wan Chai district",
+  "lat": null,
+  "lng": null,
+  "district": "灣仔區",
+  "districtEn": "Wan Chai",
+  "address": "灣仔區內多個場地",
+  "source": "manual"
+ },
+ "8336": {
+  "nameC": "觀塘區內場地",
+  "nameE": "Venues in Kwun Tong district",
+  "lat": null,
+  "lng": null,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "觀塘區內多個場地",
+  "source": "manual"
+ },
+ "8339": {
+  "nameC": "油尖旺區內場地",
+  "nameE": "Venues in Yau Tsim Mong district",
+  "lat": null,
+  "lng": null,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "油尖旺區內多個場地",
+  "source": "manual"
+ },
+ "8341": {
+  "nameC": "葵青區內場地",
+  "nameE": "Venues in Kwai Tsing district",
+  "lat": null,
+  "lng": null,
+  "district": "葵青區",
+  "districtEn": "Kwai Tsing",
+  "address": "葵青區內多個場地",
+  "source": "manual"
+ },
+ "8342": {
+  "nameC": "北區區內場地",
+  "nameE": "Venues in North district",
+  "lat": null,
+  "lng": null,
+  "district": "北區",
+  "districtEn": "North",
+  "address": "北區內多個場地",
+  "source": "manual"
+ },
+ "8343": {
+  "nameC": "西貢區內場地",
+  "nameE": "Venues in Sai Kung district",
+  "lat": null,
+  "lng": null,
+  "district": "西貢區",
+  "districtEn": "Sai Kung",
+  "address": "西貢區內多個場地",
+  "source": "manual"
+ },
+ "8344": {
+  "nameC": "沙田區內場地",
+  "nameE": "Venues in Sha Tin district",
+  "lat": null,
+  "lng": null,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "沙田區內多個場地",
+  "source": "manual"
+ },
+ "8345": {
+  "nameC": "大埔區內場地",
+  "nameE": "Venues in Tai Po district",
+  "lat": null,
+  "lng": null,
+  "district": "大埔區",
+  "districtEn": "Tai Po",
+  "address": "大埔區內多個場地",
+  "source": "manual"
+ },
+ "8346": {
+  "nameC": "荃灣區內場地",
+  "nameE": "Venues in Tsuen Wan district",
+  "lat": null,
+  "lng": null,
+  "district": "荃灣區",
+  "districtEn": "Tsuen Wan",
+  "address": "荃灣區內多個場地",
+  "source": "manual"
+ },
+ "8347": {
+  "nameC": "屯門區內場地",
+  "nameE": "Venues in Tuen Mun district",
+  "lat": null,
+  "lng": null,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯門區內多個場地",
+  "source": "manual"
+ },
+ "8348": {
+  "nameC": "元朗區內場地",
+  "nameE": "Venues in Yuen Long district",
+  "lat": null,
+  "lng": null,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "元朗區內多個場地",
+  "source": "manual"
+ },
+ "8381": {
+  "nameC": "香港單車館",
+  "nameE": "Hong Kong Velodrome",
+  "lat": 22.3130571,
+  "lng": 114.2624879,
+  "district": "西貢區",
+  "districtEn": "Sai Kung",
+  "address": "環保大道105-107號, 坑口",
+  "source": "osm"
+ },
+ "1117413": {
+  "nameC": "香港體育館 (表演場)",
+  "nameE": "Hong Kong Coliseum (Arena)",
+  "lat": 22.301318,
+  "lng": 114.181981,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "都會道9號, 油尖旺區",
+  "source": "osm"
+ },
+ "3110031": {
+  "nameC": "北區大會堂 (演奏廳)",
+  "nameE": "North District Town Hall (Auditorium)",
+  "lat": 22.501639,
+  "lng": 114.128911,
+  "district": "北區",
+  "districtEn": "North",
+  "address": "龍運街2號, 上水市",
+  "source": "lcsd"
+ },
+ "3110267": {
+  "nameC": "北區大會堂 (活動室(2))",
+  "nameE": "North District Town Hall (Function Room (2))",
+  "lat": 22.501639,
+  "lng": 114.128911,
+  "district": "北區",
+  "districtEn": "North",
+  "address": "龍運街2號, 上水市",
+  "source": "lcsd"
+ },
+ "3110565": {
+  "nameC": "北區大會堂 (活動室(1))",
+  "nameE": "North District Town Hall (Function Room (1))",
+  "lat": 22.501639,
+  "lng": 114.128911,
+  "district": "北區",
+  "districtEn": "North",
+  "address": "龍運街2號, 上水市",
+  "source": "lcsd"
+ },
+ "3210299": {
+  "nameC": "伊利沙伯體育館 (表演場)",
+  "nameE": "Queen Elizabeth Stadium (Arena)",
+  "lat": 22.275078,
+  "lng": 114.1788974,
+  "district": "灣仔區",
+  "districtEn": "Wan Chai",
+  "address": "皇后大道東18號, 灣仔區",
+  "source": "osm"
+ },
+ "6210513": {
+  "nameC": "香港中央圖書館 (地下演講廳)",
+  "nameE": "Hong Kong Central Library (G/F Lecture Theatre)",
+  "lat": 22.2799275,
+  "lng": 114.189617,
+  "district": "灣仔區",
+  "districtEn": "Wan Chai",
+  "address": "高士威道66號, 灣仔區",
+  "source": "osm"
+ },
+ "6210646": {
+  "nameC": "香港中央圖書館 (地下展覽館)",
+  "nameE": "Hong Kong Central Library (G/F Exhibition Gallery)",
+  "lat": 22.2799275,
+  "lng": 114.189617,
+  "district": "灣仔區",
+  "districtEn": "Wan Chai",
+  "address": "高士威道66號, 灣仔區",
+  "source": "osm"
+ },
+ "22512700": {
+  "nameC": "香港文化博物館 (專題展覽館一及二)",
+  "nameE": "Hong Kong Heritage Museum (Thematic Galleries 1 & 2)",
+  "lat": 22.37737,
+  "lng": 114.1853,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "文禮路1號, 沙田區",
+  "source": "lcsd"
+ },
+ "35510043": {
+  "nameC": "大埔文娛中心 (演藝廳)",
+  "nameE": "Tai Po Civic Centre (Auditorium)",
+  "lat": 22.45175,
+  "lng": 114.16815,
+  "district": "大埔區",
+  "districtEn": "Tai Po",
+  "address": "安邦路, 大埔區",
+  "source": "lcsd"
+ },
+ "35510044": {
+  "nameC": "大埔文娛中心 (黑盒劇場)",
+  "nameE": "Tai Po Civic Centre (Black Box Theatre)",
+  "lat": 22.45175,
+  "lng": 114.16815,
+  "district": "大埔區",
+  "districtEn": "Tai Po",
+  "address": "安邦路, 大埔區",
+  "source": "lcsd"
+ },
+ "35511887": {
+  "nameC": "大埔文娛中心 (活動室(1))",
+  "nameE": "Tai Po Civic Centre (Function Room (1))",
+  "lat": 22.45175,
+  "lng": 114.16815,
+  "district": "大埔區",
+  "districtEn": "Tai Po",
+  "address": "安邦路, 大埔區",
+  "source": "lcsd"
+ },
+ "35517396": {
+  "nameC": "大埔文娛中心 (活動室(2))",
+  "nameE": "Tai Po Civic Centre (Function Room (2))",
+  "lat": 22.45175,
+  "lng": 114.16815,
+  "district": "大埔區",
+  "districtEn": "Tai Po",
+  "address": "安邦路, 大埔區",
+  "source": "lcsd"
+ },
+ "35517495": {
+  "nameC": "大埔文娛中心 (大堂展覽場地)",
+  "nameE": "Tai Po Civic Centre (Foyer Exhibition Area)",
+  "lat": 22.45175,
+  "lng": 114.16815,
+  "district": "大埔區",
+  "districtEn": "Tai Po",
+  "address": "安邦路, 大埔區",
+  "source": "lcsd"
+ },
+ "36310035": {
+  "nameC": "沙田大會堂 (演奏廳)",
+  "nameE": "Sha Tin Town Hall (Auditorium)",
+  "lat": 22.38136,
+  "lng": 114.1899,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "担杆莆街, 沙田區",
+  "source": "lcsd"
+ },
+ "36310036": {
+  "nameC": "沙田大會堂 (文娛廳)",
+  "nameE": "Sha Tin Town Hall (Cultural Activities Hall)",
+  "lat": 22.38136,
+  "lng": 114.1899,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "担杆莆街, 沙田區",
+  "source": "lcsd"
+ },
+ "36310037": {
+  "nameC": "沙田大會堂 (展覽廳)",
+  "nameE": "Sha Tin Town Hall (Exhibition Gallery)",
+  "lat": 22.38136,
+  "lng": 114.1899,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "担杆莆街, 沙田區",
+  "source": "lcsd"
+ },
+ "36310304": {
+  "nameC": "沙田大會堂 (舞蹈室)",
+  "nameE": "Sha Tin Town Hall (Dance Studio)",
+  "lat": 22.38136,
+  "lng": 114.1899,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "担杆莆街, 沙田區",
+  "source": "lcsd"
+ },
+ "36310566": {
+  "nameC": "沙田大會堂 (會議室)",
+  "nameE": "Sha Tin Town Hall (Conference Room)",
+  "lat": 22.38136,
+  "lng": 114.1899,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "担杆莆街, 沙田區",
+  "source": "lcsd"
+ },
+ "36310593": {
+  "nameC": "沙田大會堂 (演講室(1))",
+  "nameE": "Sha Tin Town Hall (Lecture Room (1))",
+  "lat": 22.38136,
+  "lng": 114.1899,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "担杆莆街, 沙田區",
+  "source": "lcsd"
+ },
+ "36310594": {
+  "nameC": "沙田大會堂 (演講室(2))",
+  "nameE": "Sha Tin Town Hall (Lecture Room (2))",
+  "lat": 22.38136,
+  "lng": 114.1899,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "担杆莆街, 沙田區",
+  "source": "lcsd"
+ },
+ "36310920": {
+  "nameC": "沙田大會堂 (廣場)",
+  "nameE": "Sha Tin Town Hall (Plaza)",
+  "lat": 22.38136,
+  "lng": 114.1899,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "担杆莆街, 沙田區",
+  "source": "lcsd"
+ },
+ "36311771": {
+  "nameC": "沙田大會堂 (音樂室)",
+  "nameE": "Sha Tin Town Hall (Music Studio)",
+  "lat": 22.38136,
+  "lng": 114.1899,
+  "district": "沙田區",
+  "districtEn": "Sha Tin",
+  "address": "担杆莆街, 沙田區",
+  "source": "lcsd"
+ },
+ "50110014": {
+  "nameC": "香港文化中心 (音樂廳)",
+  "nameE": "Hong Kong Cultural Centre (Concert Hall)",
+  "lat": 22.29386,
+  "lng": 114.17053,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "九龍尖沙咀梳士巴利道10號",
+  "source": "lcsd"
+ },
+ "50110015": {
+  "nameC": "香港文化中心 (大劇院)",
+  "nameE": "Hong Kong Cultural Centre (Grand Theatre)",
+  "lat": 22.29386,
+  "lng": 114.17053,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "梳士巴利道, 油尖旺區",
+  "source": "lcsd"
+ },
+ "50110016": {
+  "nameC": "香港文化中心 (劇場)",
+  "nameE": "Hong Kong Cultural Centre (Studio Theatre)",
+  "lat": 22.29386,
+  "lng": 114.17053,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "梳士巴利道, 油尖旺區",
+  "source": "lcsd"
+ },
+ "73810020": {
+  "nameC": "香港太空館 (演講廳)",
+  "nameE": "Hong Kong Space Museum (Lecture Hall)",
+  "lat": 22.29441,
+  "lng": 114.17192,
+  "district": "油尖旺區",
+  "districtEn": "Yau Tsim Mong",
+  "address": "梳士巴利道10號, 油尖旺區",
+  "source": "lcsd"
+ },
+ "75010017": {
+  "nameC": "香港電影資料館 (電影院)",
+  "nameE": "Hong Kong Film Archive (Cinema)",
+  "lat": 22.285056,
+  "lng": 114.222075,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "鯉景道50號, 西灣河",
+  "source": "lcsd"
+ },
+ "75010293": {
+  "nameC": "香港電影資料館 (展覽廳)",
+  "nameE": "Hong Kong Film Archive (Exhibition Hall)",
+  "lat": 22.285056,
+  "lng": 114.222075,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "鯉景道50號, 西灣河",
+  "source": "lcsd"
+ },
+ "76810048": {
+  "nameC": "屯門大會堂 (演奏廳)",
+  "nameE": "Tuen Mun Town Hall (Auditorium)",
+  "lat": 22.39181,
+  "lng": 113.976771,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯匯街3號, 屯門區",
+  "source": "lcsd"
+ },
+ "76810049": {
+  "nameC": "屯門大會堂 (文娛廳)",
+  "nameE": "Tuen Mun Town Hall (Cultural Activities Hall)",
+  "lat": 22.39181,
+  "lng": 113.976771,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯匯街3號, 屯門區",
+  "source": "lcsd"
+ },
+ "76810050": {
+  "nameC": "屯門大會堂 (展覽廳)",
+  "nameE": "Tuen Mun Town Hall (Exhibition Gallery)",
+  "lat": 22.39181,
+  "lng": 113.976771,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯匯街3號, 屯門區",
+  "source": "lcsd"
+ },
+ "76810200": {
+  "nameC": "屯門大會堂 (演講室(2))",
+  "nameE": "Tuen Mun Town Hall (Lecture Room (2))",
+  "lat": 22.39181,
+  "lng": 113.976771,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯匯街3號, 屯門區",
+  "source": "lcsd"
+ },
+ "76810294": {
+  "nameC": "屯門大會堂 (舞蹈室)",
+  "nameE": "Tuen Mun Town Hall (Dance Studio)",
+  "lat": 22.39181,
+  "lng": 113.976771,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯匯街3號, 屯門區",
+  "source": "lcsd"
+ },
+ "76810295": {
+  "nameC": "屯門大會堂 (音樂室)",
+  "nameE": "Tuen Mun Town Hall (Music Studio)",
+  "lat": 22.39181,
+  "lng": 113.976771,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯匯街3號, 屯門區",
+  "source": "lcsd"
+ },
+ "76810312": {
+  "nameC": "屯門大會堂 (會議室)",
+  "nameE": "Tuen Mun Town Hall (Conference Room)",
+  "lat": 22.39181,
+  "lng": 113.976771,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯匯街3號, 屯門區",
+  "source": "lcsd"
+ },
+ "76810831": {
+  "nameC": "屯門大會堂 (演講室(1))",
+  "nameE": "Tuen Mun Town Hall (Lecture Room (1))",
+  "lat": 22.39181,
+  "lng": 113.976771,
+  "district": "屯門區",
+  "districtEn": "Tuen Mun",
+  "address": "屯匯街3號, 屯門區",
+  "source": "lcsd"
+ },
+ "87210045": {
+  "nameC": "荃灣大會堂 (演奏廳)",
+  "nameE": "Tsuen Wan Town Hall (Auditorium)",
+  "lat": 22.37109,
+  "lng": 114.11277,
+  "district": "荃灣區",
+  "districtEn": "Tsuen Wan",
+  "address": "沙咀道70號, 荃灣市",
+  "source": "lcsd"
+ },
+ "87210046": {
+  "nameC": "荃灣大會堂 (文娛廳)",
+  "nameE": "Tsuen Wan Town Hall (Cultural Activities Hall)",
+  "lat": 22.37109,
+  "lng": 114.11277,
+  "district": "荃灣區",
+  "districtEn": "Tsuen Wan",
+  "address": "沙咀道70號, 荃灣市",
+  "source": "lcsd"
+ },
+ "87210195": {
+  "nameC": "荃灣大會堂 (展覽館)",
+  "nameE": "Tsuen Wan Town Hall (Exhibition Gallery)",
+  "lat": 22.37109,
+  "lng": 114.11277,
+  "district": "荃灣區",
+  "districtEn": "Tsuen Wan",
+  "address": "沙咀道70號, 荃灣市",
+  "source": "lcsd"
+ },
+ "87310051": {
+  "nameC": "元朗劇院 (演藝廳)",
+  "nameE": "Yuen Long Theatre (Auditorium)",
+  "lat": 22.44152,
+  "lng": 114.02289,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "朗藝徑9號, 元朗區",
+  "source": "lcsd"
+ },
+ "87310196": {
+  "nameC": "元朗劇院 (演講室)",
+  "nameE": "Yuen Long Theatre (Lecture Room)",
+  "lat": 22.44152,
+  "lng": 114.02289,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "朗藝徑9號, 元朗區",
+  "source": "lcsd"
+ },
+ "87310362": {
+  "nameC": "元朗劇院 (舞蹈室)",
+  "nameE": "Yuen Long Theatre (Dance Studio)",
+  "lat": 22.44152,
+  "lng": 114.02289,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "朗藝徑9號, 元朗區",
+  "source": "lcsd"
+ },
+ "87310544": {
+  "nameC": "元朗劇院 (排演室)",
+  "nameE": "Yuen Long Theatre (Rehearsal Room)",
+  "lat": 22.44152,
+  "lng": 114.02289,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "朗藝徑9號, 元朗區",
+  "source": "lcsd"
+ },
+ "87311966": {
+  "nameC": "元朗劇院 (活動室)",
+  "nameE": "Yuen Long Theatre (Function Room)",
+  "lat": 22.44152,
+  "lng": 114.02289,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "朗藝徑9號, 元朗區",
+  "source": "lcsd"
+ },
+ "87315528": {
+  "nameC": "元朗劇院 (大堂展覽場地)",
+  "nameE": "Yuen Long Theatre (Exhibition Corner)",
+  "lat": 22.44152,
+  "lng": 114.02289,
+  "district": "元朗區",
+  "districtEn": "Yuen Long",
+  "address": "朗藝徑9號, 元朗區",
+  "source": "lcsd"
+ },
+ "87410028": {
+  "nameC": "牛池灣文娛中心 (文娛廳)",
+  "nameE": "Ngau Chi Wan Civic Centre (Cultural Activities Hall)",
+  "lat": 22.334583,
+  "lng": 114.208766,
+  "district": "黃大仙區",
+  "districtEn": "Wong Tai Sin",
+  "address": "金池徑11號, 牛池灣",
+  "source": "lcsd"
+ },
+ "87410030": {
+  "nameC": "牛池灣文娛中心 (劇院)",
+  "nameE": "Ngau Chi Wan Civic Centre (Theatre)",
+  "lat": 22.334583,
+  "lng": 114.208766,
+  "district": "黃大仙區",
+  "districtEn": "Wong Tai Sin",
+  "address": "金池徑11號, 牛池灣",
+  "source": "lcsd"
+ },
+ "87510008": {
+  "nameC": "香港大會堂 (音樂廳)",
+  "nameE": "Hong Kong City Hall (Concert Hall)",
+  "lat": 22.282279,
+  "lng": 114.161545,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "愛丁堡廣場5號, 中環",
+  "source": "lcsd"
+ },
+ "87510009": {
+  "nameC": "香港大會堂 (演奏廳)",
+  "nameE": "Hong Kong City Hall (Recital Hall)",
+  "lat": 22.282279,
+  "lng": 114.161545,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "愛丁堡廣場5號, 中環",
+  "source": "lcsd"
+ },
+ "87510010": {
+  "nameC": "香港大會堂 (劇院)",
+  "nameE": "Hong Kong City Hall (Theatre)",
+  "lat": 22.282279,
+  "lng": 114.161545,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "愛丁堡廣場5號, 中環",
+  "source": "lcsd"
+ },
+ "87510305": {
+  "nameC": "香港大會堂 (展覽廳)",
+  "nameE": "Hong Kong City Hall (Exhibition Hall)",
+  "lat": 22.282279,
+  "lng": 114.161545,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "愛丁堡廣場5號, 中環",
+  "source": "lcsd"
+ },
+ "87510494": {
+  "nameC": "香港大會堂 (展覽館)",
+  "nameE": "Hong Kong City Hall (Exhibition Gallery)",
+  "lat": 22.282279,
+  "lng": 114.161545,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "愛丁堡廣場5號, 中環",
+  "source": "lcsd"
+ },
+ "87610118": {
+  "nameC": "高山劇場 (劇院)",
+  "nameE": "Ko Shan Theatre (Theatre)",
+  "lat": 22.31368,
+  "lng": 114.18556,
+  "district": "九龍城區",
+  "districtEn": "Kowloon City",
+  "address": "高山道77號, 九龍城區",
+  "source": "lcsd"
+ },
+ "87616551": {
+  "nameC": "高山劇場 (新翼演藝廳)",
+  "nameE": "Ko Shan Theatre (New Wing Auditorium)",
+  "lat": 22.31368,
+  "lng": 114.18556,
+  "district": "九龍城區",
+  "districtEn": "Kowloon City",
+  "address": "高山道77號, 九龍城區",
+  "source": "lcsd"
+ },
+ "87710033": {
+  "nameC": "西灣河文娛中心 (文娛廳)",
+  "nameE": "Sai Wan Ho Civic Centre (Cultural Activities Hall)",
+  "lat": 22.2818,
+  "lng": 114.222501,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "聖十字徑, 西灣河",
+  "source": "lcsd"
+ },
+ "87710034": {
+  "nameC": "西灣河文娛中心 (劇院)",
+  "nameE": "Sai Wan Ho Civic Centre (Theatre)",
+  "lat": 22.2818,
+  "lng": 114.222501,
+  "district": "東區",
+  "districtEn": "Eastern",
+  "address": "聖十字徑, 西灣河",
+  "source": "lcsd"
+ },
+ "87810039": {
+  "nameC": "上環文娛中心 (展覽廳)",
+  "nameE": "Sheung Wan Civic Centre (Exhibition Hall)",
+  "lat": 22.28602,
+  "lng": 114.14967,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "皇后大道中345號, 上環",
+  "source": "lcsd"
+ },
+ "87810041": {
+  "nameC": "上環文娛中心 (演講廳)",
+  "nameE": "Sheung Wan Civic Centre (Lecture Hall)",
+  "lat": 22.28602,
+  "lng": 114.14967,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "皇后大道中345號, 上環",
+  "source": "lcsd"
+ },
+ "87810042": {
+  "nameC": "上環文娛中心 (劇院)",
+  "nameE": "Sheung Wan Civic Centre (Theatre)",
+  "lat": 22.28602,
+  "lng": 114.14967,
+  "district": "中西區",
+  "districtEn": "Central & Western",
+  "address": "皇后大道中345號, 上環",
+  "source": "lcsd"
+ },
+ "826517385": {
+  "nameC": "深水埗公共圖書館 (香港中央圖書館多用途展示及閱覽區)",
+  "nameE": "Sham Shui Po Public Library (Hong Kong Central Library Multi-Purpose Display and Reading Area\n)",
+  "lat": 22.3305389,
+  "lng": 114.1490257,
+  "district": "深水埗區",
+  "districtEn": "Sham Shui Po",
+  "address": "連翔道38號, 深水埗區",
+  "source": "osm"
+ },
+ "826817392": {
+  "nameC": "東九文化中心 (劇場)",
+  "nameE": "East Kowloon Cultural Centre (The Theatre)",
+  "lat": 22.32427,
+  "lng": 114.21494,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "牛頭角道, 觀塘區",
+  "source": "lcsd"
+ },
+ "826817417": {
+  "nameC": "東九文化中心 (劇院)",
+  "nameE": "East Kowloon Cultural Centre (The Hall)",
+  "lat": 22.32427,
+  "lng": 114.21494,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "牛頭角道, 觀塘區",
+  "source": "lcsd"
+ },
+ "826817418": {
+  "nameC": "東九文化中心 (創館)",
+  "nameE": "East Kowloon Cultural Centre (The Lab)",
+  "lat": 22.32427,
+  "lng": 114.21494,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "牛頭角道, 觀塘區",
+  "source": "lcsd"
+ },
+ "826817419": {
+  "nameC": "東九文化中心 (形館)",
+  "nameE": "East Kowloon Cultural Centre (The Turns)",
+  "lat": 22.32427,
+  "lng": 114.21494,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "牛頭角道, 觀塘區",
+  "source": "lcsd"
+ },
+ "826817420": {
+  "nameC": "東九文化中心 (樂館)",
+  "nameE": "East Kowloon Cultural Centre (The Beats)",
+  "lat": 22.32427,
+  "lng": 114.21494,
+  "district": "觀塘區",
+  "districtEn": "Kwun Tong",
+  "address": "牛頭角道, 觀塘區",
+  "source": "lcsd"
+ }
+}
